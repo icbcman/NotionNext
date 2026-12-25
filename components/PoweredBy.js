@@ -9,9 +9,9 @@ export default function PoweredBy(props) {
     <div className={`inline text-sm font-serif ${props.className || ''}`}>
       <span className='mr-1'>Powered by</span>
       <a
-        href='https://notion.so/'
+        href='https://github.com/notionnext-org/NotionNext'
         className='underline justify-start'>
-        All Notion Tools- {siteConfig('VERSION')}
+        NotionNext {siteConfig('VERSION')}
       </a>
       .
     </div>
